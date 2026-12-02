@@ -1039,7 +1039,6 @@ main section > .page-divider {
 
 .fab:hover { transform: scale(1.08); }
 
-.fab-whatsapp { background: #25D366; color: var(--ivory); border-color: #25D366; }
 .fab-music.playing i { animation: spin 4s linear infinite; }
 
 @keyframes spin { to { transform: rotate(360deg); } }
